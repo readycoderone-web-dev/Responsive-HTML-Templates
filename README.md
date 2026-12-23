@@ -1,27 +1,30 @@
-# Responsive HTML5 Templates
+## HTML5 Template Pack Description
 
-Ten standalone, responsive HTML5 templates for modern websites and applications.
+Launch your next web project faster with a curated collection of ten standalone, responsive HTML5 templates built for modern websites and web applications.
 
-## Templates
+Designed with clean, semantic markup and a mobile-first approach, each template operates independently without bloated frameworks or heavy dependencies. Whether you are building a SaaS landing page, a personal portfolio, a product showcase, or an interactive dashboard, these layouts adapt seamlessly across desktops, tablets, and smartphones.
 
-- [SaaS landing page](./landing-page/index.html)
-- [Creative portfolio](./portfolio/index.html)
-- [Professional business website](./business/index.html)
-- [Editorial blog](./blog/index.html)
-- [Analytics dashboard](./dashboard/index.html)
-- [Modern e-commerce](./ecommerce/index.html)
-- [Restaurant](./restaurant/index.html)
-- [Healthcare](./healthcare/index.html)
-- [Creative agency](./agency/index.html)
-- [Conference event](./event/index.html)
+## Key Features
 
-## Features
+• Ten Distinct Layouts: A versatile mix of multi-purpose designs tailored for startups, agencies, portfolios, blogs, and web apps.
 
-- Responsive layouts for desktop, tablet, and mobile
-- Semantic HTML5 markup
-- Mobile navigation
-- Separate CSS and JavaScript assets for every template
-- No build tools or external dependencies
+• 100% Standalone Architecture: Self-contained HTML, CSS, and vanilla JavaScript files make integration effortless—drop them straight into any existing stack or static host.
+
+• Fully Responsive Design: Fluid grids and flexible media ensure crisp typography and balanced spacing on every screen size.
+
+• Clean, Semantic HTML5: Well-structured, W3C-valid code built for accessibility, fast load times, and strong SEO performance.
+
+• Easy Customisation: Clearly commented stylesheets and modular components allow you to swap colours, fonts, and sections in minutes.
+
+## What’s Included
+
+• 10 ready-to-use HTML5 template files
+
+• Modular, well-documented CSS stylesheets
+
+• Lightweight, dependency-free JavaScript interactions
+
+• Quick-start documentation for setup and customisation
 
 ## Project Structure
 
