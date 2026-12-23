@@ -58,7 +58,3 @@ Responsive-HTML-Templates/
 ## Usage
 
 Open a template's `index.html` directly in a browser. Each template loads its own assets from its local `assets/` folder, so it can be copied and customized independently.
-
-## License
-
-These templates are free to use and modify for both personal and commercial projects. No attribution is required.
