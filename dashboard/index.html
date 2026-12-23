@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A responsive analytics dashboard template">
+  <title>Pulse — Dashboard</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="dashboard-body">
+  <div class="dashboard-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">P</span><span>Pulse</span></a>
+      <nav class="side-nav" aria-label="Dashboard navigation">
+        <a class="active" href="#"><span>◫</span><span>Overview</span></a>
+        <a href="#"><span>▦</span><span>Analytics</span></a>
+        <a href="#"><span>◷</span><span>Orders</span></a>
+        <a href="#"><span>♙</span><span>Customers</span></a>
+        <a href="#"><span>⚙</span><span>Settings</span></a>
+      </nav>
+    </aside>
+    <main class="dashboard-main">
+      <header class="dashboard-top"><div><span class="eyebrow">Wednesday, Dec 23</span><h1>Good morning, Maya</h1></div><div class="top-actions"><button class="btn" type="button">+ New report</button><div class="avatar">MK</div></div></header>
+      <section class="dashboard-stats" aria-label="Key metrics">
+        <article class="dash-card"><span class="label">Total revenue</span><strong>$48,290</strong><span class="trend-up">↑ 12.5%</span></article>
+        <article class="dash-card"><span class="label">New orders</span><strong>1,284</strong><span class="trend-up">↑ 8.2%</span></article>
+        <article class="dash-card"><span class="label">Active users</span><strong>9,432</strong><span class="trend-down">↓ 1.4%</span></article>
+        <article class="dash-card"><span class="label">Conversion</span><strong>3.82%</strong><span class="trend-up">↑ 0.6%</span></article>
+      </section>
+      <section class="dashboard-grid">
+        <article class="dash-card"><div style="display:flex;justify-content:space-between"><strong>Revenue overview</strong><span class="label">Last 7 days</span></div><div class="chart" aria-label="Revenue chart"><div class="bar" style="height:42%"></div><div class="bar alt" style="height:58%"></div><div class="bar" style="height:51%"></div><div class="bar alt" style="height:72%"></div><div class="bar" style="height:66%"></div><div class="bar alt" style="height:84%"></div><div class="bar" style="height:94%"></div></div></article>
+        <article class="dash-card"><strong>Recent activity</strong><div class="activity" style="margin-top:18px"><div class="activity-item"><div class="activity-dot">$</div><div><p>Payment received</p><small>2 minutes ago</small></div></div><div class="activity-item"><div class="activity-dot">+</div><div><p>New customer added</p><small>18 minutes ago</small></div></div><div class="activity-item"><div class="activity-dot">↗</div><div><p>Report exported</p><small>1 hour ago</small></div></div></div></article>
+      </section>
+      <section class="dash-card table-card"><div style="display:flex;justify-content:space-between;margin-bottom:8px"><strong>Recent orders</strong><a href="#" class="label">View all</a></div><table class="data-table"><thead><tr><th>Order</th><th>Customer</th><th>Date</th><th>Total</th><th>Status</th></tr></thead><tbody><tr><td>#1048</td><td>Jordan Lee</td><td>Dec 23</td><td>$284.00</td><td><span class="status">Paid</span></td></tr><tr><td>#1047</td><td>Sam Rivera</td><td>Dec 22</td><td>$142.50</td><td><span class="status pending">Pending</span></td></tr><tr><td>#1046</td><td>Casey Brown</td><td>Dec 22</td><td>$318.00</td><td><span class="status">Paid</span></td></tr></tbody></table></section>
+    </main>
+  </div>
+  <script src="assets/script.js"></script>
+</body>
+</html>
